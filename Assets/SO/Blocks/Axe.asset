@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3433ef2829044884a86bb3c8b391d1eb, type: 3}
+  m_Name: Axe
+  m_EditorClassIdentifier: Assembly-CSharp::BlockConfig
+  Category: 2
+  Height: 6
+  Obstacles:
+  - Prefab: {fileID: 137496398569767750, guid: 040cdc11caab76649ba34c12531408c8, type: 3}
+    Position: {x: 0, y: 5.5}
+    Rotation: 0
+    Motion: 2
+    MoveTarget: {x: 0, y: 0}
+    Speed: 0
+    SwingAngle: 60
+    SwingPeriod: 2
+    SwingPhase: 0
+  ActivationDistance: 6
